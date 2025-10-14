@@ -14,7 +14,7 @@
 
 ### Algemene planning
 
-*   [] example
+*   [ ] example
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
 
@@ -33,5 +33,8 @@
 | API Naam | Functie | Integratie |
 | :-- | :-- | :-- |
 | **Spotify?** | example |
+| **TMDB** | example |
+| **Youtube Data** | example |
+| **Open Weather** | example |
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
