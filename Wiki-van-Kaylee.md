@@ -46,39 +46,8 @@ Nu ga ik nakijken wat mijn hoofdvraag gaat worden om uiteindelijk een visualisat
 3. track.popularity
 4. charts of playlist endpoints (zoals “Top 50” per land)
 
-2. Audio-eigenschappen & Muziekstijlen
-**Hoofdvraagopties:**
-1. Hoe verschillen de muzikale eigenschappen (zoals tempo, energie en valence) tussen genres?
-2. Wat zijn de typische audio-eigenschappen van de populairste liedjes van [jaar]?
-3. Hoe onderscheidt de muziek van [artiest] zich qua audiofeatures van die van vergelijkbare artiesten?
 
-**Mogelijke visualisaties:**
-1. Scatterplot (energie vs. dansbaarheid)
-2. Radar chart (gemiddelde audiofeatures per genre)
-3. Boxplot (distributie van valence/tempo per artiest of genre)
-
-**Relevante API-data:**
-audio-features endpoint
-artist → genres
-track → popularity
-
-3. Regionale & Culturele Vergelijkingen
-**Hoofdvraagopties:**
-1. Welke verschillen zijn er tussen de populairste genres in verschillende landen?
-2. Hoe varieert de gemiddelde “dansbaarheid” van muziek tussen regio’s?
-3. Zijn er overeenkomsten in muziekvoorkeuren tussen buurlanden?
-
-**Mogelijke visualisaties:**
-1. Wereldkaart of choropleth (kleur op basis van metric zoals energie)
-2. Clusterdiagram (landen met vergelijkbare muzieksmaken)
-3. Bar charts per regio
-
-**Relevante API-data:**
-1. playlist/{country_code}/top-tracks
-2. audio-features
-3. track.popularity
-
-4. Artiestanalyse
+2. Artiestanalyse
 **Hoofdvraagopties:**
 1. Hoe evolueert de muzikale stijl van [artiest] over de jaren heen?
 2. Hoe verhoudt de populariteit van samenwerkingen van [artiest] zich tot zijn/haar solo-werk?
@@ -95,7 +64,8 @@ album/{id}/tracks
 audio-features
 artist-related-artists
 
-5. Tijd & Seizoenseffecten
+
+3. Tijd & Seizoenseffecten
 **Hoofdvraagopties:**
 1. Veranderen de kenmerken van populaire nummers door de seizoenen heen (bijv. vrolijkere liedjes in de zomer)?
 2. Is er een trend in tempo of energie bij hitnummers door de jaren heen?
