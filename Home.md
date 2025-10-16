@@ -32,9 +32,8 @@
 
 | API Naam | Functie | Integratie |
 | :-- | :-- | :-- |
-| **Spotify?** | example |
-| **TMDB** | example |
-| **Youtube Data** | example |
-| **Open Weather** | example |
+| **Spotify** | Alle individuele data over jouw muzieksmaak.| 0Auth |
+| **IMDB** | Informatie over films die in bioscopen hebben gedraaid. | apiKey |
+| **Pokemon ICG** | Alle huidige informatie over Pokèmon kaarten zoals waarde en statistieken. | apiKey |
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
