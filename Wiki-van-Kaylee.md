@@ -23,13 +23,14 @@ Donderdag heb ik uitleg gekregen over API's en over het fetchen van API's. Hier 
 | :-- | :-- | :-- |
 | **Spotify** | Alle individuele data over jouw muzieksmaak.| 0Auth |
 | **IMDB** | Informatie over films die in bioscopen hebben gedraaid. | apiKey |
-| **Pokemon ICG** | Alle huidige informatie over Pokèmon kaarten zoals waarde en statistieken. | apiKey |
+| **Pokémon ICG** | Alle huidige informatie over Pokémon kaarten zoals waarde en statistieken. | apiKey |
 
 Kijkende naar deze lijst ga ik toch kiezen voor Spotify, omdat hier heel veel informatie te vinden is over muzieksmaak en artiesten.
 
 Nu ga ik nakijken wat mijn hoofdvraag gaat worden om uiteindelijk een visualisatie van te gaan maken.
 
 1. Populariteit & Trends
+
 **Hoofdvraagopties:**
 1. Hoe verandert de populariteit van een artiest in de loop van de tijd op Spotify?
 2. Welke genres zijn het populairst in 2025 vergeleken met vijf jaar geleden?
@@ -48,6 +49,7 @@ Nu ga ik nakijken wat mijn hoofdvraag gaat worden om uiteindelijk een visualisat
 
 
 2. Artiestanalyse
+
 **Hoofdvraagopties:**
 1. Hoe evolueert de muzikale stijl van [artiest] over de jaren heen?
 2. Hoe verhoudt de populariteit van samenwerkingen van [artiest] zich tot zijn/haar solo-werk?
@@ -66,6 +68,7 @@ artist-related-artists
 
 
 3. Tijd & Seizoenseffecten
+
 **Hoofdvraagopties:**
 1. Veranderen de kenmerken van populaire nummers door de seizoenen heen (bijv. vrolijkere liedjes in de zomer)?
 2. Is er een trend in tempo of energie bij hitnummers door de jaren heen?
@@ -80,5 +83,30 @@ artist-related-artists
 1. user/recently-played (individueel)
 2. charts of playlist endpoints per periode
 3. audio-features
+
+Na onderzoek te hebben gedaan naar de Spotify web API ben ik erachter gekomen dat het heel moeilijk is om een goeie hoofdvraag te bedenken die echt een goeie visualisatie kunnen bieden. Daarom ga ik nu verder onderzoek doen naar de Pokémon TCG API, omdat dit mijn tweede keuze was en daarnaast ook heel interessant kan zijn met de waarde meenement in de visualisatie.
+
+Hiervan heb ik de volgende API's gevonden die bruikbaar kunnen zijn:
+
+| API Naam | Functie | Integratie | Link |
+| :-- | :-- | :-- | :-- |
+| **PokeAPI** | Informatie over Pokémon kaarten zelf.| Public | https://pokeapi.co/ |
+| **TCG PLayer** | Prijzen en data over huidige assortiment van verkochte Pokémon. | APIKey, Public | https://developer.tcgplayer.com/ |
+| **Pokémon TCG** | Alle huidige informatie over Pokémon kaarten zoals waarde en statistieken. | APIKey | https://pokemontcg.io/ |
+
+De gevonden API's geven wat informatie, maar niet heel uitgebreid aangezien het veel gaat over Pokémon kaarten zelf en daar valt weinig in te categoriseren. De categoriën zijn wel benoemd met de Pokémon TCG en TCG Player.
+
+Daarmee word informatie in real time opgehaald en verwerkt. Dit is alleen niet zo met de PokéAPI aangezien die alleen maar statistieken weergeeft van bestaande Pokémon kaarten en deze niet nodig heeft voor actuele data.
+
+De Pokémon TCG heeft een hele uitgebreidde documentatie zie ik na dat je uiteindelijk hebt ingelogd voor een APIkey. Ook kan ik zien dat hier het bestand in json wordt gestuurd en daarmee ook makkelijk kan gebruiken voor mijn project.
+
+Na het vinden van de data is het verstandig om een onderzoeksvraag te komen. Hier heb ik het volgende bedacht:
+"Zijn zeldzame kaarten (rarity) altijd meer waard dan gewone kaarten?"
+
+Als laatste had ik de vraag gesteld welke visualisatie ik voor mij zie voor dit onderwerp en hierbij heb ik de volgende ideeën genoteerd:
+1. Een Bar chart die huidige prijzen laat zien van sommige Pokémons of überhaupt de prijswaarde in het algemeen laten zien.
+2. Ik kan een visueel beeld weergeven van de meest populaire Pokémon kaarten en eventueel Pokémon kaarten op basis van schattigheid (kijkende naar welke Pokémon kaarten populair en als schattig worden aanschouwt).
+3. Een visueel beeld van de plekken waar Pokémon kaarten en vaakst beschadigd zijn. (en hoe)
+4. Als extra zou ik nog kunnen denken aan een kaartzoeker met filter en sorteer opties, maar dit wil ik later nog gaan uitwerken.
 
 ---
