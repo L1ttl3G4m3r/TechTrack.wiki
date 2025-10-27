@@ -110,3 +110,13 @@ Als laatste had ik de vraag gesteld welke visualisatie ik voor mij zie voor dit 
 4. Als extra zou ik nog kunnen denken aan een kaartzoeker met filter en sorteer opties, maar dit wil ik later nog gaan uitwerken.
 
 ---
+
+## Week 2: Concept duidelijk stellen & ...
+
+**Doel:** Een goed begin voor de eindopdracht
+
+In de vakantie ben ik aan de slag gegaan met onderzoek doen naar de dataset die ik heb gekozen. Hier kwam ik al snel achter dat ik alle data kan vinden die ik nodig heb. Daar ben ik heel blij mee, want daardoor hoef ik niet moeilijk te doen en verschillende API's samen proberen te voegen. Hiervan heb ik een conceptvoorstel gemaakt en deze heb ik op maandag ingeleverd op dlo en kan je vinden met de volgende link: [Conceptvoorstel](https://github.com/L1ttl3G4m3r/TechTrack/blob/main/Pok%C3%A9monTCG/Pok%C3%A9mon%20TCG%20Value%20Explorer%20-%20Kaylee%20Hoek.pdf)
+
+Hierbij heb ik dan ook de benodigde aanpassingen gemaakt in mijn wiki om de benoemde onderwerpen goed in een planning neer te zetten.
+
+---
