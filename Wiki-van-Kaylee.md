@@ -119,4 +119,6 @@ In de vakantie ben ik aan de slag gegaan met onderzoek doen naar de dataset die 
 
 Hierbij heb ik dan ook de benodigde aanpassingen gemaakt in mijn wiki om de benoemde onderwerpen goed in een planning neer te zetten.
 
+De volgende les waar ik bij was ben ik aan de slag gegaan met het opzetten van SvelteKit en D3. Dit heb ik in visual code goed geïnstalleerd en in de dev branch aangemaakt. Ook heb ik een .env aangemaakt en goed gekoppeld zodat deze APIKey niet in GitHub komt te staan.
+
 ---
