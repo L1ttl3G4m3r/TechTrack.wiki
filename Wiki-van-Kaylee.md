@@ -121,4 +121,7 @@ Hierbij heb ik dan ook de benodigde aanpassingen gemaakt in mijn wiki om de beno
 
 De volgende les waar ik bij was ben ik aan de slag gegaan met het opzetten van SvelteKit en D3. Dit heb ik in visual code goed geïnstalleerd en in de dev branch aangemaakt. Ook heb ik een .env aangemaakt en goed gekoppeld zodat deze APIKey niet in GitHub komt te staan.
 
+Als opeen volgend heb ik gekeken of ik d3 werkende kon krijgen met eigen ingevulde data. Hier is een foto van de uitslag:
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/week3.png" height="200">
+
 ---
