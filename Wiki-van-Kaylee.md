@@ -111,7 +111,7 @@ Als laatste had ik de vraag gesteld welke visualisatie ik voor mij zie voor dit 
 
 ---
 
-## Week 2: Concept duidelijk stellen & ...
+## Week 2: Concept duidelijk stellen & dataset koppelen
 
 **Doel:** Een goed begin voor de eindopdracht
 
@@ -123,5 +123,14 @@ De volgende les waar ik bij was ben ik aan de slag gegaan met het opzetten van S
 
 Als opeen volgend heb ik gekeken of ik d3 werkende kon krijgen met eigen ingevulde data. Hier is een foto van de uitslag:
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/week3.png" height="200">
+
+---
+
+## Week 3: 
+
+**Doel:** blabla chocoladevla
+
+Op maandag is er uitleg gegeven over het maken van verschillende Charts in D3. Hier waren opdrachten van in codepen die ik heb gemaakt om het onder de knie te krijgen.
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdracht.png" height="200">
 
 ---
