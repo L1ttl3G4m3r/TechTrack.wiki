@@ -128,9 +128,9 @@ Als opeen volgend heb ik gekeken of ik d3 werkende kon krijgen met eigen ingevul
 
 ## Week 3: 
 
-**Doel:** blabla chocoladevla
+**Doel:** D3 uitwerken
 
 Op maandag is er uitleg gegeven over het maken van verschillende Charts in D3. Hier waren opdrachten van in codepen die ik heb gemaakt om het onder de knie te krijgen.
-<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdracht.png" height="200">
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdracht.png" height="100">
 
 ---
