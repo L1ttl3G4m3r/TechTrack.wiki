@@ -137,4 +137,7 @@ Daarna heb ik mijn best gedaan om het met d3 op te lossen door het kijken naar d
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdrachtGoed.png" height="100">
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdrachtGoedCode.png" height="200">
 
+Als laatste moest er van elke auto een cirkel komen met een aparte radius.
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdrachtCircle.png" height="200">
+
 ---
