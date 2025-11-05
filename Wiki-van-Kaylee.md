@@ -140,4 +140,7 @@ Daarna heb ik mijn best gedaan om het met d3 op te lossen door het kijken naar d
 Als laatste moest er van elke auto een cirkel komen met een aparte radius.
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdrachtCircle.png" height="200">
 
+Dinsdag ben ik aan de slag gegaan met kleuren laten corrensponderen aan de cirkels en daarbij dus aan de data. Ik heb daarvoor Laura haar d3indepth link gebruikt om mijzelf hierover te informeren. dit is het eindresultaat:
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdrachtColor.png" height="200">
+
 ---
