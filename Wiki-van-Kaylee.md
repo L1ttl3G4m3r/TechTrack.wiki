@@ -143,4 +143,32 @@ Als laatste moest er van elke auto een cirkel komen met een aparte radius.
 Dinsdag ben ik aan de slag gegaan met kleuren laten corrensponderen aan de cirkels en daarbij dus aan de data. Ik heb daarvoor Laura haar d3indepth link gebruikt om mijzelf hierover te informeren. dit is het eindresultaat:
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdrachtColor.png" height="200">
 
+Ik ben ook verder gegaan aan het verbeteren van mijn project en heb de volgende dingen ondervonden:
+
+###Struggles
+
+**Global CSS koppelen:** De grootste uitdaging deze week was om één centrale CSS (global.css) correct te laten werken voor meerdere Svelte pagina’s (+page.svelte). Het bleek lastig om de stijlen van zowel de homepagina als de binderpagina consistent toe te passen zonder dat component-specifieke stijlen elkaar overschreven.
+
+**Overlay en D3 integratie:** Het opzetten van een overlay voor datavisualisaties met D3 was ingewikkelder dan verwacht, omdat de data eerst geladen moet zijn voordat de chart gerenderd kan worden, en het SVG-element dynamisch moest worden aangestuurd vanuit Svelte.
+
+**Sorteren van kaarten:** Het implementeren van meerdere sorteermogelijkheden (prijs, zeldzaamheid, naam) en ervoor zorgen dat de UI direct reageert op veranderingen was technisch uitdagend. Vooral omgaan met ontbrekende data (bijv. kaarten zonder prijs of zeldzaamheid) gaf complicaties.
+
+###Wat ik hebt geleerd
+
+**Svelte reactive statements:** Ik heb geleerd hoe je reactive statements gebruikt ($:) om de UI automatisch bij te werken wanneer data verandert, bijvoorbeeld voor het renderen van de D3 chart zodra de overlay opent.
+
+**Event handling tussen componenten:** Door het cardsLoaded event van PriceMarket naar de parent te sturen, heb ik inzicht gekregen in hoe dataflow werkt in Svelte.
+
+**CSS centralisatie:** Het samenvoegen van alle stijlen van verschillende pagina’s in één global.css geeft mij een beter overzicht en maakt consistent design makkelijker. Ik heb ook geleerd hoe :global werkt in Svelte om stijlen buiten component scope te laten gelden.
+
+**API werken en data manipulatie:** Het ophalen van kaarten via de Pokémon TCG API en het random selecteren van kaarten heeft mij ervaring gegeven met fetch, API endpoints, paginering en dynamische data in een frontend framework.
+
+###Huidige uitdagingen / waar ik vast loop
+
+**Global CSS koppelen:** Ondanks dat de global.css in de projectstructuur staat en in elke +page.svelte wordt geïmporteerd, lijken sommige stijlen nog niet correct toegepast op alle pagina’s. Vooral de binding van grid-layouts en specifieke overlay styling werkt soms inconsistent. Het blijft onduidelijk of het probleem in de import volgorde, component-specifieke styles of de Svelte compiler ligt.
+
+**Dynamische charts renderen:** De overlay werkt, maar het renderen van de bar chart reageert niet altijd zoals verwacht als de data nog niet volledig geladen is.
+
+**Event-driven updates:** Het sorteren en direct updaten van de binder grid vergt een goede combinatie van reactive statements en event handlers, wat soms leidt tot race conditions bij het laden van data.
+
 ---
