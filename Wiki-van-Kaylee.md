@@ -145,7 +145,7 @@ Dinsdag ben ik aan de slag gegaan met kleuren laten corrensponderen aan de cirke
 
 Ik ben ook verder gegaan aan het verbeteren van mijn project en heb de volgende dingen ondervonden:
 
-###Struggles
+### Struggles
 
 **Global CSS koppelen:** De grootste uitdaging deze week was om één centrale CSS (global.css) correct te laten werken voor meerdere Svelte pagina’s (+page.svelte). Het bleek lastig om de stijlen van zowel de homepagina als de binderpagina consistent toe te passen zonder dat component-specifieke stijlen elkaar overschreven.
 
@@ -153,7 +153,7 @@ Ik ben ook verder gegaan aan het verbeteren van mijn project en heb de volgende 
 
 **Sorteren van kaarten:** Het implementeren van meerdere sorteermogelijkheden (prijs, zeldzaamheid, naam) en ervoor zorgen dat de UI direct reageert op veranderingen was technisch uitdagend. Vooral omgaan met ontbrekende data (bijv. kaarten zonder prijs of zeldzaamheid) gaf complicaties.
 
-###Wat ik hebt geleerd
+### Wat ik hebt geleerd
 
 **Svelte reactive statements:** Ik heb geleerd hoe je reactive statements gebruikt ($:) om de UI automatisch bij te werken wanneer data verandert, bijvoorbeeld voor het renderen van de D3 chart zodra de overlay opent.
 
@@ -163,7 +163,7 @@ Ik ben ook verder gegaan aan het verbeteren van mijn project en heb de volgende 
 
 **API werken en data manipulatie:** Het ophalen van kaarten via de Pokémon TCG API en het random selecteren van kaarten heeft mij ervaring gegeven met fetch, API endpoints, paginering en dynamische data in een frontend framework.
 
-###Huidige uitdagingen / waar ik vast loop
+### Huidige uitdagingen / waar ik vast loop
 
 **Global CSS koppelen:** Ondanks dat de global.css in de projectstructuur staat en in elke +page.svelte wordt geïmporteerd, lijken sommige stijlen nog niet correct toegepast op alle pagina’s. Vooral de binding van grid-layouts en specifieke overlay styling werkt soms inconsistent. Het blijft onduidelijk of het probleem in de import volgorde, component-specifieke styles of de Svelte compiler ligt.
 
