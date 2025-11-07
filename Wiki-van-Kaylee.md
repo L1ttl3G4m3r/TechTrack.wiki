@@ -1,6 +1,6 @@
 # Wiki van Kaylee: TechTrack
 
-Welkom bij de Wiki pagina van Kaylee. Hierin beschrijf ik mijn vooruitgangen en iteraties voor de 6 weken werkende aan de TechTrack. Bij vragen of onduidelijkheden, neem gerust contact op.
+Welkom bij de Wiki pagina van Kaylee. Hierin beschrijf ik mijn vooruitgang en iteraties gedurende de 6 weken werkend aan TechTrack. Bij vragen of onduidelijkheden, neem gerust contact op.
 
 ---
 
@@ -8,167 +8,141 @@ Welkom bij de Wiki pagina van Kaylee. Hierin beschrijf ik mijn vooruitgangen en 
 
 **Doel:** Een solide basis leggen voor JavaScript en API's.
 
-In week 1 lag de focus op het herhalen van essentiële JavaScript-concepten. De behandelde onderwerpen omvatten:
+In week 1 lag de focus op het herhalen van essentiële JavaScript-concepten zoals **objecten, arrays, functies en scope**. Om deze concepten te oefenen, heb ik opdrachten uitgewerkt in GitHub in een aparte map: [Oefen Opdrachten](https://github.com/L1ttl3G4m3r/TechTrack/tree/main/TechTrackExercises).
 
-* Objecten en Arrays
-* Functies en Scope
+Op woensdag kon ik helaas niet aanwezig zijn vanwege ziekte, maar ik heb nagevraagd wat er was gedaan. Er bleek een bordspel over code te zijn gespeeld en er ging een brandalarm af, waardoor er weinig van de les overbleef.
 
-Om deze concepten te oefenen, heb ik opdrachten uitgewerkt in GitHub. Ik heb een aparte map aangemaakt voor de oefenopdrachten om zo fijn te kunnen werken. Hier is de link naar deze map: [Oefen Opdrachten](https://github.com/L1ttl3G4m3r/TechTrack/tree/main/TechTrackExercises).
-
-Op Woensdag wat ik er niet bij vanwege ziekte, maar ik heb nagevraagd wat we hebben gedaan en hier kwam uit dat er een bordspel is gespeeld over code en dat er een brandalarm af ging waardoor er vrij weinig over bleef van de les.
-
-Donderdag heb ik uitleg gekregen over API's en over het fetchen van API's. Hier heb ik onderzoek naar gedaan welke API ik mogelijk interesant vond om te gaan kiezen en te gaan gebruiken voor mijn eind opdracht. Hier is het volgende uitgekomen.
+Donderdag kreeg ik uitleg over API's en het fetchen van API's. Hier ben ik verder onderzoek naar gaan doen om te bepalen welke API geschikt zou zijn voor mijn eindopdracht. Dit leidde tot de volgende mogelijke keuzes:
 
 | API Naam | Functie | Integratie |
 | :-- | :-- | :-- |
-| **Spotify** | Alle individuele data over jouw muzieksmaak.| 0Auth |
-| **IMDB** | Informatie over films die in bioscopen hebben gedraaid. | apiKey |
-| **Pokémon ICG** | Alle huidige informatie over Pokémon kaarten zoals waarde en statistieken. | apiKey |
+| **Spotify** | Alle individuele data over jouw muzieksmaak | OAuth |
+| **IMDB** | Informatie over films die in bioscopen hebben gedraaid | API Key |
+| **Pokémon TCG** | Alle huidige informatie over Pokémon kaarten zoals waarde en statistieken | API Key |
 
-Kijkende naar deze lijst ga ik toch kiezen voor Spotify, omdat hier heel veel informatie te vinden is over muzieksmaak en artiesten.
-
-Nu ga ik nakijken wat mijn hoofdvraag gaat worden om uiteindelijk een visualisatie van te gaan maken.
-
-1. Populariteit & Trends
-
-**Hoofdvraagopties:**
-1. Hoe verandert de populariteit van een artiest in de loop van de tijd op Spotify?
-2. Welke genres zijn het populairst in 2025 vergeleken met vijf jaar geleden?
-3. Hoe verschillen de toptracks per land in termen van energie, dansbaarheid of stemming?
-
-**Mogelijke visualisaties:**
-1. Tijdlijn / line chart (populariteit per maand/jaar)
-2. Bar chart per genre of land
-3. Heatmap van populariteit per land
-
-**Relevante API-data:**
-1. artist/{id}/top-tracks
-2. audio-features
-3. track.popularity
-4. charts of playlist endpoints (zoals “Top 50” per land)
-
-
-2. Artiestanalyse
-
-**Hoofdvraagopties:**
-1. Hoe evolueert de muzikale stijl van [artiest] over de jaren heen?
-2. Hoe verhoudt de populariteit van samenwerkingen van [artiest] zich tot zijn/haar solo-werk?
-3. Wat zijn de meest kenmerkende audiofeatures van [artiest]?
-
-**Mogelijke visualisaties:**
-1. Tijdlijn van audiofeatures per album
-2. Scatterplot van songs (energie vs. valence, kleur per album)
-3. Network graph (samenwerkingen tussen artiesten)
-
-**Relevante API-data:**
-artist/{id}/albums
-album/{id}/tracks
-audio-features
-artist-related-artists
-
-
-3. Tijd & Seizoenseffecten
-
-**Hoofdvraagopties:**
-1. Veranderen de kenmerken van populaire nummers door de seizoenen heen (bijv. vrolijkere liedjes in de zomer)?
-2. Is er een trend in tempo of energie bij hitnummers door de jaren heen?
-3. Zijn er verschillen in de muziek die mensen luisteren op weekdagen versus weekends?
-
-**Mogelijke visualisaties:**
-1. Line charts per maand of seizoen
-2. Boxplots per tijdsperiode
-3. Correlatiegrafieken (bijv. maand ↔ energie)
-
-**Relevante API-data:**
-1. user/recently-played (individueel)
-2. charts of playlist endpoints per periode
-3. audio-features
-
-Na onderzoek te hebben gedaan naar de Spotify web API ben ik erachter gekomen dat het heel moeilijk is om een goeie hoofdvraag te bedenken die echt een goeie visualisatie kunnen bieden. Daarom ga ik nu verder onderzoek doen naar de Pokémon TCG API, omdat dit mijn tweede keuze was en daarnaast ook heel interessant kan zijn met de waarde meenement in de visualisatie.
-
-Hiervan heb ik de volgende API's gevonden die bruikbaar kunnen zijn:
-
-| API Naam | Functie | Integratie | Link |
-| :-- | :-- | :-- | :-- |
-| **PokeAPI** | Informatie over Pokémon kaarten zelf.| Public | https://pokeapi.co/ |
-| **TCG PLayer** | Prijzen en data over huidige assortiment van verkochte Pokémon. | APIKey, Public | https://developer.tcgplayer.com/ |
-| **Pokémon TCG** | Alle huidige informatie over Pokémon kaarten zoals waarde en statistieken. | APIKey | https://pokemontcg.io/ |
-
-De gevonden API's geven wat informatie, maar niet heel uitgebreid aangezien het veel gaat over Pokémon kaarten zelf en daar valt weinig in te categoriseren. De categoriën zijn wel benoemd met de Pokémon TCG en TCG Player.
-
-Daarmee word informatie in real time opgehaald en verwerkt. Dit is alleen niet zo met de PokéAPI aangezien die alleen maar statistieken weergeeft van bestaande Pokémon kaarten en deze niet nodig heeft voor actuele data.
-
-De Pokémon TCG heeft een hele uitgebreidde documentatie zie ik na dat je uiteindelijk hebt ingelogd voor een APIkey. Ook kan ik zien dat hier het bestand in json wordt gestuurd en daarmee ook makkelijk kan gebruiken voor mijn project.
-
-Na het vinden van de data is het verstandig om een onderzoeksvraag te komen. Hier heb ik het volgende bedacht:
-"Zijn zeldzame kaarten (rarity) altijd meer waard dan gewone kaarten?"
-
-Als laatste had ik de vraag gesteld welke visualisatie ik voor mij zie voor dit onderwerp en hierbij heb ik de volgende ideeën genoteerd:
-1. Een Bar chart die huidige prijzen laat zien van sommige Pokémons of überhaupt de prijswaarde in het algemeen laten zien.
-2. Ik kan een visueel beeld weergeven van de meest populaire Pokémon kaarten en eventueel Pokémon kaarten op basis van schattigheid (kijkende naar welke Pokémon kaarten populair en als schattig worden aanschouwt).
-3. Een visueel beeld van de plekken waar Pokémon kaarten en vaakst beschadigd zijn. (en hoe)
-4. Als extra zou ik nog kunnen denken aan een kaartzoeker met filter en sorteer opties, maar dit wil ik later nog gaan uitwerken.
+Na afweging heb ik besloten verder te kijken naar de **Pokémon TCG API**, omdat dit een interessant onderwerp biedt voor visualisatie op basis van kaarten en waarde.
 
 ---
 
-## Week 2: Concept duidelijk stellen & dataset koppelen
+## Week 2: Concept vaststellen & dataset koppelen
 
-**Doel:** Een goed begin voor de eindopdracht
+**Doel:** Een goed begin voor de eindopdracht en data beschikbaar maken.
 
-In de vakantie ben ik aan de slag gegaan met onderzoek doen naar de dataset die ik heb gekozen. Hier kwam ik al snel achter dat ik alle data kan vinden die ik nodig heb. Daar ben ik heel blij mee, want daardoor hoef ik niet moeilijk te doen en verschillende API's samen proberen te voegen. Hiervan heb ik een conceptvoorstel gemaakt en deze heb ik op maandag ingeleverd op dlo en kan je vinden met de volgende link: [Conceptvoorstel](https://github.com/L1ttl3G4m3r/TechTrack/blob/main/Pok%C3%A9monTCG/Pok%C3%A9mon%20TCG%20Value%20Explorer%20-%20Kaylee%20Hoek.pdf)
+Tijdens de vakantie ben ik begonnen met het onderzoeken van de dataset. Al snel ontdekte ik dat alle benodigde informatie beschikbaar is via de Pokémon TCG API en de TCGPlayer API. Hierdoor hoefde ik geen data van meerdere bronnen samen te voegen. Op basis hiervan heb ik een conceptvoorstel gemaakt en ingeleverd: [Conceptvoorstel](https://github.com/L1ttl3G4m3r/TechTrack/blob/main/Pok%C3%A9monTCG/Pok%C3%A9mon%20TCG%20Value%20Explorer%20-%20Kaylee%20Hoek.pdf).
 
-Hierbij heb ik dan ook de benodigde aanpassingen gemaakt in mijn wiki om de benoemde onderwerpen goed in een planning neer te zetten.
+Daarnaast heb ik SvelteKit opgezet en D3 geïnstalleerd in Visual Studio Code. Ook heb ik een `.env`-bestand aangemaakt voor mijn API key, zodat deze veilig buiten GitHub blijft.
 
-De volgende les waar ik bij was ben ik aan de slag gegaan met het opzetten van SvelteKit en D3. Dit heb ik in visual code goed geïnstalleerd en in de dev branch aangemaakt. Ook heb ik een .env aangemaakt en goed gekoppeld zodat deze APIKey niet in GitHub komt te staan.
+Daarna heb ik getest of D3 werkte met eigen data en hier alvast enkele visualisaties mee opgezet:  
 
-Als opeen volgend heb ik gekeken of ik d3 werkende kon krijgen met eigen ingevulde data. Hier is een foto van de uitslag:
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/week3.png" height="200">
 
 ---
 
-## Week 3: 
+## Week 3: D3 opdrachten, CSS en API integratie
 
-**Doel:** D3 uitwerken
+**Doel:** Styling optimaliseren, API koppelen en D3 visualisaties werkend krijgen.
 
-Op maandag is er uitleg gegeven over het maken van verschillende Charts in D3. Hier waren opdrachten van in codepen die ik heb gemaakt om het onder de knie te krijgen.
+### D3 opdrachten
+
+Tijdens deze week heb ik gewerkt aan **D3 visualisaties**:
+
+- Op maandag uitleg gekregen over verschillende charts in D3 en opdrachten uitgevoerd.  
+- Oefeningen gedaan met circles, kleuren en radius op basis van dataset.  
+
+Voorbeelden van mijn vooruitgang:
+
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdracht.png" height="100">
-
-Daarna heb ik mijn best gedaan om het met d3 op te lossen door het kijken naar de voorbeelden in de slides en heb ik de volgende data:
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdrachtGoed.png" height="100">
-<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdrachtGoedCode.png" height="200">
-
-Als laatste moest er van elke auto een cirkel komen met een aparte radius.
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdrachtCircle.png" height="200">
-
-Dinsdag ben ik aan de slag gegaan met kleuren laten corrensponderen aan de cirkels en daarbij dus aan de data. Ik heb daarvoor Laura haar d3indepth link gebruikt om mijzelf hierover te informeren. dit is het eindresultaat:
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/joinsOpdrachtColor.png" height="200">
 
-Ik ben ook verder gegaan aan het verbeteren van mijn project en heb de volgende dingen ondervonden:
+---
 
-### Struggles
+### Donderdag: CSS optimalisatie en Svelte structuur
 
-**Global CSS koppelen:** De grootste uitdaging deze week was om één centrale CSS (global.css) correct te laten werken voor meerdere Svelte pagina’s (+page.svelte). Het bleek lastig om de stijlen van zowel de homepagina als de binderpagina consistent toe te passen zonder dat component-specifieke stijlen elkaar overschreven.
+Op donderdag heb ik mij volledig gefocust op **CSS**. Ik heb de styling van het hele project van top tot teen gefixt en ervoor gezorgd dat alles netjes staat op elke pagina. Hierbij heb ik:
 
-**Overlay en D3 integratie:** Het opzetten van een overlay voor datavisualisaties met D3 was ingewikkelder dan verwacht, omdat de data eerst geladen moet zijn voordat de chart gerenderd kan worden, en het SVG-element dynamisch moest worden aangestuurd vanuit Svelte.
+- De map- en componentstructuur in **SvelteKit** opgezet zodat alles logisch en overzichtelijk staat.  
+- Alle stijlen **gecentraliseerd** in één global.css, inclusief grids en flex-layouts.  
+- Componenten zo gestyled dat ze **responsief** en consistent op elke pagina worden weergegeven.  
 
-**Sorteren van kaarten:** Het implementeren van meerdere sorteermogelijkheden (prijs, zeldzaamheid, naam) en ervoor zorgen dat de UI direct reageert op veranderingen was technisch uitdagend. Vooral omgaan met ontbrekende data (bijv. kaarten zonder prijs of zeldzaamheid) gaf complicaties.
+**Vooruitgang:**  
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/werkende%20css.png" alt="CSS overzicht" height="200">
 
-### Wat ik hebt geleerd
+---
 
-**Svelte reactive statements:** Ik heb geleerd hoe je reactive statements gebruikt ($:) om de UI automatisch bij te werken wanneer data verandert, bijvoorbeeld voor het renderen van de D3 chart zodra de overlay opent.
+### Vrijdag: API integratie en dataset koppelen
 
-**Event handling tussen componenten:** Door het cardsLoaded event van PriceMarket naar de parent te sturen, heb ik inzicht gekregen in hoe dataflow werkt in Svelte.
+Op vrijdag ben ik bezig geweest met **het koppelen van de API**. Aanvankelijk gebruikte ik de Pokémon TCG API, maar deze werkte niet optimaal en was beperkt in interactie. Daarom ben ik overgestapt naar de **Pokemon Price Tracker API**, die actuele marktprijzen en interactieve data levert.
 
-**CSS centralisatie:** Het samenvoegen van alle stijlen van verschillende pagina’s in één global.css geeft mij een beter overzicht en maakt consistent design makkelijker. Ik heb ook geleerd hoe :global werkt in Svelte om stijlen buiten component scope te laten gelden.
+#### Struggles:
 
-**API werken en data manipulatie:** Het ophalen van kaarten via de Pokémon TCG API en het random selecteren van kaarten heeft mij ervaring gegeven met fetch, API endpoints, paginering en dynamische data in een frontend framework.
+- Eerst probeerde ik **alle API-aanroepen in één server.js** te doen, maar dit leidde tot conflicten en overschreven data.  
+- Uiteindelijk heb ik **twee aparte server.js bestanden aangemaakt** (één voor elke pagina), zodat elk onderdeel van de applicatie zijn eigen data betrouwbaar kan ophalen.  
+- Ik moest de code volledig herschrijven zodat deze **compatibel is met de nieuwe dataset**, inclusief marktprijzen, zeldzaamheid en set-namen.  
+- Ik heb de documentatie grondig bestudeerd om te begrijpen hoe ik de API correct kan aanspreken.  
 
-### Huidige uitdagingen / waar ik vast loop
+#### Resultaten:
 
-**Global CSS koppelen:** Ondanks dat de global.css in de projectstructuur staat en in elke +page.svelte wordt geïmporteerd, lijken sommige stijlen nog niet correct toegepast op alle pagina’s. Vooral de binding van grid-layouts en specifieke overlay styling werkt soms inconsistent. Het blijft onduidelijk of het probleem in de import volgorde, component-specifieke styles of de Svelte compiler ligt.
+- Elke pagina heeft nu een **eigen server-side load function**, waardoor data betrouwbaar wordt geladen.  
+- Componenten tonen **de top 9 duurste Pokémon kaarten in een 3x3 grid**, met naam, set en marktprijs.  
+- Sorteren op prijs, naam en zeldzaamheid werkt correct.  
+- Overlay-functionaliteit met D3 is opgezet en klaar voor verdere visualisaties.
 
-**Dynamische charts renderen:** De overlay werkt, maar het renderen van de bar chart reageert niet altijd zoals verwacht als de data nog niet volledig geladen is.
+**Vooruitgang:**  
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/nieuwe%20api.png" alt="Kaarten geladen overzicht" height="200">
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/nieuwe%20api%20binder.png" alt="Overlay D3 voorbeeld" height="200">
 
-**Event-driven updates:** Het sorteren en direct updaten van de binder grid vergt een goede combinatie van reactive statements en event handlers, wat soms leidt tot race conditions bij het laden van data.
+---
+
+##Keuzes en Overwegingen
+
+Tijdens deze week heb ik verschillende **bewuste keuzes** gemaakt in de opzet van mijn project. Hieronder een overzicht:
+
+### 1. Timer verwijderen
+Aanvankelijk had ik een timer toegevoegd die de resterende tijd tot nieuwe data zou weergeven.  
+**Keuze:** Ik heb besloten deze te verwijderen omdat ik dit **onnodig vond** voor de functionaliteit van mijn project. De kaarten worden sowieso in real-time geladen via de server-side functies, dus een timer voegde weinig waarde toe.
+
+### 2. URL API-aanroep
+Tijdens het werken met de Pokémon Price Tracker API kwam ik erachter dat **geen enkele andere manier werkte** om de API correct aan te spreken.  
+**Keuze:** Ik heb ervoor gekozen om de API aan te spreken via de URL:  
+
+```javascript
+const res = await fetch(
+    `https://www.pokemonpricetracker.com/api/v2/cards?sortBy=price&sortOrder=desc&limit=9`,
+    {
+        headers: { Authorization: `Bearer ${SECRET_API_KEY}` }
+    }
+);
+
+### 3. Overlay functionaliteit
+- De datavisualisatie (D3 chart) wordt **niet standaard weergegeven**, maar kan geopend en gesloten worden door de gebruiker.
+- Hierdoor blijft de pagina overzichtelijk en kan de gebruiker zelf kiezen wanneer de chart zichtbaar is.
+- Openen via de 📊-knop en sluiten via de terugknop in de overlay.
+
+### 4. Gebruik van reactive statements
+- Ik heb ervoor gekozen om de code te schrijven zonder veel `$:` reactive statements.
+- Reden: ik ben hier nog niet genoeg mee bekend om dit veilig overal toe te passen.
+- Sorteren en rendering van de overlay gebeuren via expliciete functies en event-handling.
+
+### 5. Server-side data en caching
+- Data wordt opgehaald in `binder/+page.server.js` en gecached voor 1 uur.
+- Conclusie: voorkomt overmatig API-verkeer en houdt de pagina responsief.
+
+### 6. Sorteren van kaarten
+- Kaarten kunnen client-side worden gesorteerd op:
+- Prijs (hoog → laag)
+- Naam (A → Z)
+- Zeldzaamheid
+- Dit gebeurt volledig op basis van de `displayedCards` array.
+
+### 7. Gebruik van marktprijzen
+- De originele `price` property van de API gaf vaak `0` terug.
+- Ik heb gekozen om de actuele marktprijs (`prices.market`) te gebruiken.
+- Conclusie: toont altijd een realistische waarde voor de kaarten.
+
+### 8. Componentstructuur
+- Alle logica staat nu in **+page.svelte**, zodat Card en PriceMarket alleen verantwoordelijk zijn voor rendering.
+- Conclusie: eenvoudiger te debuggen en overzichtelijk voor toekomstige uitbreidingen.
 
 ---
