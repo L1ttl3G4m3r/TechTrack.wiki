@@ -114,6 +114,7 @@ const res = await fetch(
         headers: { Authorization: `Bearer ${SECRET_API_KEY}` }
     }
 );
+```
 
 ### 3. Overlay functionaliteit
 - De datavisualisatie (D3 chart) wordt **niet standaard weergegeven**, maar kan geopend en gesloten worden door de gebruiker.
