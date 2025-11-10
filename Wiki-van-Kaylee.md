@@ -147,3 +147,19 @@ const res = await fetch(
 - Conclusie: eenvoudiger te debuggen en overzichtelijk voor toekomstige uitbreidingen.
 
 ---
+
+## Week 4
+
+**Doel:** API op de juiste manier aanspreken in mijn routing en eerste d3 visualisatie maken.
+
+### Feedback
+
+Op maandag bij het laten zien van mijn vooruitgang kreeg ik de vraag voor welke doelgroep ik deze visualisatie ga maken en hier kon ik nog niet een heel goed antwoord op geven. Dat betekend dat ik daar deze week een beter beeld voor mijzelf voor moet maken zodat ik daarna een bij behorende visualisatie kan maken.
+
+Daarnaast werd er ook gezegd dat ik niet perse de +page.server.js bestanden nodig heb om in mijn lib map een algemene server.js file te hebben en hier ben ik dan ook meteen mee aan de slag gegaan. Echter liep ik al snel vast omdat ik via de server side de API probeer te fetchen. Danny gaf mij toen het advies om de API toe te voegen aan componenten i.p.v. de server side pagina's zelf. Hiermee ga ik komende week dan ook verder.
+
+Eerst heb ik hier de server.js aangepast en goed geroute.
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/week4_1.png" alt="Code over het verplaatsen van de server.js" height="200">
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/week4_2.png" alt="Code over het verplaatsen van de server.js" height="200">
+
+---
