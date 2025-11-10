@@ -55,8 +55,9 @@ Daarnaast wil ik met het project laten zien dat data op een speelse, interactiev
 
 ## Overzicht Schema API's
 
-| API Naam | Functie | Integratie |
-| :-- | :-- | :-- |
-| **Pokemon ICG** | Alle huidige informatie over Pokèmon kaarten zoals waarde en statistieken. | apiKey |
+| API Naam | Functie | Integratie | Gebruik |
+| :-- | :-- | :-- | :-- |
+| **Pokemon ICG** | Alle huidige informatie over Pokèmon kaarten zoals waarde en statistieken. | apiKey | Niet meer in gebruik |
+| **Pokémon Price Tracker | Betere API, waar ik kan filteren op duurste kaarten | apiKey | In gebruik |
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
