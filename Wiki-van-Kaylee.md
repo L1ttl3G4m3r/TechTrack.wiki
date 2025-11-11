@@ -163,4 +163,8 @@ Eerst heb ik hier de server.js aangepast en goed geroute.
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/week4_1.png" alt="Code over het verplaatsen van de server.js" height="200">
 <img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/week4_2.png" alt="Code over het verplaatsen van de server.js" height="200">
 
+Dinsdag hadden wij een les over datum en coördinaten en dat is voor mij niet zo van toepassing dus ik ben verder gegaan aan het kijken of ik de verdere feedback van Danny kan verwerken. Echter heb ik voor mijn gevoel elke manier geprobeerd, maar het blijft altijd vragen om een server side aanspreek punt om zo veilig de data in te kunnen laden. Daarbij heb ik het dan ook opgegeven om alles in server.js te krijgen. Wel heb ik meerdere componenten gemaakt waarin data wordt opgehaald van server.js.
+
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/week4_3.png" height="200">
+
 ---
