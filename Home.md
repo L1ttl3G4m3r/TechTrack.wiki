@@ -3,11 +3,12 @@
 2. [Project Voortgang](#project-voortgang)
 3. [List of Requirements](#list-of-requirements)
 4. [Overzicht schema API's](#overzicht-schema-api's)
+5. [Verdieping Doelgroep](#verdieping-doelgroep)
 
 ## Documentatie
 
 ### Links naar verschillende platformen die heb gebruikt voor mijn visualisatie en concept
-[Figma link](https://www.figma.com/example)
+[Pokémon Price Tracker](https://www.pokemonpricetracker.com)
 
 
 ## Project Voortgang
@@ -20,7 +21,9 @@
 
 ### Doel van het project
 Het doel van dit project is om via interactieve visualisaties inzicht te geven in de relatie tussen de zeldzaamheid van Pokémon TCG-kaarten en hun waarde.
+
 Door de data van de Pokémon TCG Developer API te gebruiken, wil ik onderzoeken of er daadwerkelijk een duidelijke correlatie is tussen rarity en prijs, of dat andere factoren (zoals type, set of populariteit) een rol spelen.
+
 
 Daarnaast wil ik met het project laten zien dat data op een speelse, interactieve en visueel aantrekkelijke manier gepresenteerd kan worden, passend bij de Pokémon-wereld.
 
@@ -59,5 +62,30 @@ Daarnaast wil ik met het project laten zien dat data op een speelse, interactiev
 | :-- | :-- | :-- | :-- |
 | **Pokemon ICG** | Alle huidige informatie over Pokèmon kaarten zoals waarde en statistieken. | apiKey | Niet meer in gebruik |
 | **Pokémon Price Tracker | Betere API, waar ik kan filteren op duurste kaarten | apiKey | In gebruik |
+
+<p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
+
+## Verdieping Doelgroep
+
+### Wie?
+
+- Liefhebbers van Pokémon: spelers, verzamelaars, nostalgische fans.
+- Mensen die kaartmateriaal zien als meer dan een hobby: namelijk als potentieel waarde-object.
+- Personen die marktinzicht willen. Niet alleen welke kaart mooi/zleden is, maar ook hoe waarde zich historisch ontwikkelt.
+
+### Wat is de behoefte?
+
+- Inzicht in "waar de waarde zit" binnen Pokémon-kaarten: zeldzaamheid, staat, editie, print, populariteit, meta-waarde.
+- Een manier om kaarten te beoordelen als "asset", met data, trends, vergelijken van edities.
+- Historische contect: Waarom is kaart A aanzienlijk in prijs gestegen? Wat waren de triggers?
+- Een tool of framework waarmee ze betere keuzes kunnen maken: welke kaarten zijn "ondergewaardeerd", welke risico op waardedaling, etc.
+
+### Historisch perspectief: evolutie van waarde
+
+- De eerste uitgaven (base set, eerste print) en waarom die nu nog waardevol zijn.
+- De invloed van grading (zoals PSA of andere grading instanties)
+- Deviaties: speciale promo's, alternatieve covers, internationale varianten.
+- Uitbraken in populariteit (bijv. door media)
+- Risico's: overdrukking, herdrukking, veranderende game-meta of populariteit, opkomst van digitale kaarten.
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
