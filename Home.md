@@ -41,6 +41,7 @@ Daarnaast wil ik met het project laten zien dat data op een speelse, interactiev
 
 ### Feedback van week 5
 *   [ ] Primaire kleur van kaart in D3 lijnen neerzetten.
+*   [ ] Bij D3 een filter optie met "Near Mint" "Damaged" etc. (Ook als je op de lijn klikt dat de rest qua opacity omlaag gaat)
 *   [ ] Pagina met specifieke info per Pokémon kaart met versimpelde lijn grafiek.
 *   [ ] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
 *   [ ] Visueel beter maken (same width per kaart).
