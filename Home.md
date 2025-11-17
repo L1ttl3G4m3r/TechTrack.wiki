@@ -30,17 +30,25 @@ Daarnaast wil ik met het project laten zien dat data op een speelse, interactiev
 
 ### Algemene planning
 
-*   [ ] API-Key toevoegen
-*   [ ] Testdata ophalen (set, rarity, prijs)
-*   [ ] Alleen relevante velden selecteren (Data opschonen)
-*   [ ] Grid layout, hoverflip, filters (Kaartengalerij bouwen)
-*   [ ] Dynamische weergave met animatie (Bubbelchart ontwikkelen)
-*   [ ] Sparkles, transitions, pop-ups (Interactie & animatie finetunen)
-*   [ ] Data interpreteren: klopt alles?
+*   [X] API-Key toevoegen
+*   [X] Testdata ophalen (set, rarity, prijs)
+*   [X] Alleen relevante velden selecteren (Data opschonen)
+*   [X] Grid layout, hoverflip, filters (Kaartengalerij bouwen)
+*   [X] Dynamische weergave met animatie (Linechart ontwikkelen)
+*   [X] Sparkles, transitions, pop-ups (Interactie & animatie finetunen)
+*   [X] Data interpreteren: klopt alles?
 *   [ ] Presentatie voorbereiden (uitleg data)
 
+### Feedback van week 5
+*   [ ] Primaire kleur van kaart in D3 lijnen neerzetten.
+*   [ ] Pagina met specifieke info per Pokémon kaart met versimpelde lijn grafiek.
+*   [ ] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
+*   [ ] Visueel beter maken (same width per kaart).
+*   [ ] USD naar EUR converter.
+*   [ ] Extra pagina met uitleg over de Pokémon kaarten.
+
 ### Als ik tijd over heb
-*   [ ] Extra filteropties (type, set, generatie)
+*   [X] Extra filteropties (type, set, generatie)
 *   [ ] Responsive layout voor mobiel/tablet)
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
@@ -76,14 +84,12 @@ Daarnaast wil ik met het project laten zien dat data op een speelse, interactiev
 ### Wat is de behoefte?
 
 - Inzicht in "waar de waarde zit" binnen Pokémon-kaarten: zeldzaamheid, staat, editie, print, populariteit, meta-waarde.
-- Een manier om kaarten te beoordelen als "asset", met data, trends, vergelijken van edities.
 - Historische contect: Waarom is kaart A aanzienlijk in prijs gestegen? Wat waren de triggers?
 - Een tool of framework waarmee ze betere keuzes kunnen maken: welke kaarten zijn "ondergewaardeerd", welke risico op waardedaling, etc.
 
 ### Historisch perspectief: evolutie van waarde
 
 - De eerste uitgaven (base set, eerste print) en waarom die nu nog waardevol zijn.
-- De invloed van grading (zoals PSA of andere grading instanties)
 - Deviaties: speciale promo's, alternatieve covers, internationale varianten.
 - Uitbraken in populariteit (bijv. door media)
 - Risico's: overdrukking, herdrukking, veranderende game-meta of populariteit, opkomst van digitale kaarten.
