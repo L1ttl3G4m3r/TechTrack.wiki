@@ -192,12 +192,12 @@ En toen ik eindelijk de juiste data kon ophalen heb ik deze data verwerkt in een
 Op maandag zijn er 2 user tests gedaan om te kijken wat er nog ontbreekt of niet gesnapt wordt aan de browser. Hier kwamen veel ondervindingen uit en dat heb ik als extra doelen toevoegd op de hoofdpagina:
 
 *   [ ] Primaire kleur van kaart in D3 lijnen neerzetten.
-*   [ ] Bij D3 een filter optie met "Near Mint" "Damaged" etc. (Ook als je op de lijn klikt dat de rest qua opacity omlaag gaat)
-*   [ ] Pagina met specifieke info per Pokémon kaart met versimpelde lijn grafiek.
-*   [ ] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
 *   [ ] Visueel beter maken (same width per kaart).
+*   [ ] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
 *   [ ] USD naar EUR converter.
 *   [ ] Extra pagina met uitleg over de Pokémon kaarten.
+*   [ ] Bij D3 een filter optie met "Near Mint" "Damaged" etc. (Ook als je op de lijn klikt dat de rest qua opacity omlaag gaat)
+*   [ ] Pagina met specifieke info per Pokémon kaart met versimpelde lijn grafiek.
 
 Deze doelen wil ik kijken in hoeverre ik kan komen en als dit mij niet lukt ik dit dan ook zeker aangeef als wat ik had gedaan als ik meer tijd had gehad.
 
