@@ -95,7 +95,7 @@ Op vrijdag ben ik bezig geweest met **het koppelen van de API**. Aanvankelijk ge
 
 ---
 
-##Keuzes en Overwegingen
+## Keuzes en Overwegingen
 
 Tijdens deze week heb ik verschillende **bewuste keuzes** gemaakt in de opzet van mijn project. Hieronder een overzicht:
 
@@ -169,10 +169,40 @@ Dinsdag hadden wij een les over datum en coördinaten en dat is voor mij niet zo
 
 Woensdag en Vrijdag ben ik de hele tijd bezig geweest met het laten werken van de historische waarde van alle Pokémon kaarten. In de les van vrijdag kwam Danny met een manier hoe ik de routing kan doen met alle bestanden en heb hier de code op aangepast voordat ik verder ging coderen.
 
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/week5_1.png" height="200">
+
 Ik heb daarna nog met Danny gesproken over het niet kunnen ophalen van de geschiedenis van de Pokémon kaarten en die heeft mij een beetje kunnen helpen, maar omdat de documentatie hiervan niet helemaal accuraat was vond ik het moeilijk om op de juiste manier aan te spreken. Eerst dacht ik dat het lag aan de url waarmee ik de API aansprak, maar na het sturen naar de console kwam ik erachter dat hij wel alle data ophielt.
+
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/week5_2.png" height="200">
 
 Toen keek ik bij het opvragen van de juiste code in mijn Clean code javascript bestand en na vaak op 1 manier ophalen niet lukte heb ik het opgelost door per routing te kijken waar het fout ging. Het bleek fout te gaan bij het aanspreken van de "Near Mint" attribute. Doordat ik dit wist heb ik eerst een functie gemaakt die de code ophaalt tot en met deze attribute en daarna heb ik met een andere functie eronder apart de juiste routing aangeslagen. Zo heb ik ook de belangrijke data kunnen ophalen (aangezien ik niet alles nodig had).
 
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/ReadMeImages/week5_3.png" height="200">
+
 En toen ik eindelijk de juiste data kon ophalen heb ik deze data verwerkt in een mooie D3 visualisatie die ik later nog mooier wil maken, maar ik ben nu al blij dat het werkt aangezien ik hier wel even een tijdje bij stil heb gestaan.
+
+---
+
+## Week 5
+
+**Doel:** De code optimaliseren en testen.
+
+### User test
+
+Op maandag zijn er 2 user tests gedaan om te kijken wat er nog ontbreekt of niet gesnapt wordt aan de browser. Hier kwamen veel ondervindingen uit en dat heb ik als extra doelen toevoegd op de hoofdpagina:
+
+*   [ ] Primaire kleur van kaart in D3 lijnen neerzetten.
+*   [ ] Bij D3 een filter optie met "Near Mint" "Damaged" etc. (Ook als je op de lijn klikt dat de rest qua opacity omlaag gaat)
+*   [ ] Pagina met specifieke info per Pokémon kaart met versimpelde lijn grafiek.
+*   [ ] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
+*   [ ] Visueel beter maken (same width per kaart).
+*   [ ] USD naar EUR converter.
+*   [ ] Extra pagina met uitleg over de Pokémon kaarten.
+
+Deze doelen wil ik kijken in hoeverre ik kan komen en als dit mij niet lukt ik dit dan ook zeker aangeef als wat ik had gedaan als ik meer tijd had gehad.
+
+Ook heb ik een formulier moeten invullen die ik op woensdag heb af gemaakt aangezien ik toen ook de code review heb gedaan. Dit is het ingevulde bestand:
+
+[User Tests & Code review](test)
 
 ---
