@@ -45,7 +45,7 @@ Daarnaast wil ik met het project laten zien dat data op een speelse, interactiev
 *   [ ] Pagina met specifieke info per Pokémon kaart met versimpelde lijn grafiek.
 *   [ ] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
 *   [ ] Visueel beter maken (same width per kaart).
-*   [ ] USD naar EUR converter.
+*   [X] USD naar EUR converter.
 *   [ ] Extra pagina met uitleg over de Pokémon kaarten.
 
 ### Als ik tijd over heb
