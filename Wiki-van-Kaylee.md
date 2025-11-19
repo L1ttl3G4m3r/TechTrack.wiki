@@ -203,6 +203,6 @@ Deze doelen wil ik kijken in hoeverre ik kan komen en als dit mij niet lukt ik d
 
 Ook heb ik een formulier moeten invullen die ik op woensdag heb af gemaakt aangezien ik toen ook de code review heb gedaan. Dit is het ingevulde bestand:
 
-[User Tests & Code review](test)
+[User Tests & Code review](https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/Pok%C3%A9monTCG/TT202526-Peer%20feedback.pdf)
 
 ---
