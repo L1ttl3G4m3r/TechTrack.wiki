@@ -191,8 +191,8 @@ En toen ik eindelijk de juiste data kon ophalen heb ik deze data verwerkt in een
 
 Op maandag zijn er 2 user tests gedaan om te kijken wat er nog ontbreekt of niet gesnapt wordt aan de browser. Hier kwamen veel ondervindingen uit en dat heb ik als extra doelen toevoegd op de hoofdpagina:
 
-*   [ ] Primaire kleur van kaart in D3 lijnen neerzetten.
-*   [ ] Visueel beter maken (same width per kaart).
+*   [X] Primaire kleur van kaart in D3 lijnen neerzetten.
+*   [X] Visueel beter maken (same width per kaart).
 *   [ ] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
 *   [X] USD naar EUR converter.
 *   [ ] Extra pagina met uitleg over de Pokémon kaarten.
