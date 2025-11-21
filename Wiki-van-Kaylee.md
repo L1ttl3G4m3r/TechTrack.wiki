@@ -193,7 +193,7 @@ Op maandag zijn er 2 user tests gedaan om te kijken wat er nog ontbreekt of niet
 
 *   [X] Primaire kleur van kaart in D3 lijnen neerzetten.
 *   [X] Visueel beter maken (same width per kaart).
-*   [ ] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
+*   [X] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
 *   [X] USD naar EUR converter.
 *   [ ] Extra pagina met uitleg over de Pokémon kaarten.
 *   [ ] Bij D3 een filter optie met "Near Mint" "Damaged" etc. (Ook als je op de lijn klikt dat de rest qua opacity omlaag gaat)
