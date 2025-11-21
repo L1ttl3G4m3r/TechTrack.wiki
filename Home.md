@@ -43,14 +43,14 @@ Daarnaast wil ik met het project laten zien dat data op een speelse, interactiev
 *   [X] Primaire kleur van kaart in D3 lijnen neerzetten.
 *   [ ] Bij D3 een filter optie met "Near Mint" "Damaged" etc. (Ook als je op de lijn klikt dat de rest qua opacity omlaag gaat)
 *   [ ] Pagina met specifieke info per Pokémon kaart met versimpelde lijn grafiek.
-*   [ ] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
+*   [X] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
 *   [X] Visueel beter maken (same width per kaart).
 *   [X] USD naar EUR converter.
-*   [ ] Extra pagina met uitleg over de Pokémon kaarten.
+*   [X] Extra pagina met uitleg over de Pokémon kaarten.
 
 ### Als ik tijd over heb
 *   [X] Extra filteropties (type, set, generatie)
-*   [ ] Responsive layout voor mobiel/tablet)
+*   [X] Responsive layout voor mobiel/tablet)
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
 
