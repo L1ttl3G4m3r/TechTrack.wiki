@@ -195,7 +195,8 @@ Op maandag zijn er 2 user tests gedaan om te kijken wat er nog ontbreekt of niet
 *   [X] Visueel beter maken (same width per kaart).
 *   [X] Op homepagina een waaier maken van verschillende kaarten i.p.v. 1.
 *   [X] USD naar EUR converter.
-*   [ ] Extra pagina met uitleg over de Pokémon kaarten.
+*   [X] Extra pagina met uitleg over de Pokémon kaarten.
+*   [X] I met uileg over Pokémon termen.
 *   [ ] Bij D3 een filter optie met "Near Mint" "Damaged" etc. (Ook als je op de lijn klikt dat de rest qua opacity omlaag gaat)
 *   [ ] Pagina met specifieke info per Pokémon kaart met versimpelde lijn grafiek.
 
@@ -204,5 +205,29 @@ Deze doelen wil ik kijken in hoeverre ik kan komen en als dit mij niet lukt ik d
 Ook heb ik een formulier moeten invullen die ik op woensdag heb af gemaakt aangezien ik toen ook de code review heb gedaan. Dit is het ingevulde bestand:
 
 [User Tests & Code review](https://github.com/L1ttl3G4m3r/TechTrack/blob/dev/Pok%C3%A9monTCG/TT202526-Peer%20feedback.pdf)
+
+### Code optimalisatie
+
+Op dinsdag heb ik me gericht op het semantisch verbeteren van mijn code. Hierbij heb ik vooral de KISS-methode toegepast. Ook heb ik meer comments toegevoegd, zodat de code beter overdraagbaar is.
+
+Tijdens de code review op woensdag kreeg ik terug dat mijn code duidelijk en logisch is opgebouwd. Wel gebruik ik soms termen die voor sommige klasgenoten minder bekend zijn. Dat wil ik aan het einde van het project oppakken, zodat ik in één keer consistent taalgebruik kan doorvoeren en meteen kan controleren of de code na de aanpassingen nog naar behoren werkt.
+
+### Server live zetten
+
+Op vrijdag ben ik met Danny aan de slag gegaan met het live zetten van mijn server via Render. Ik koos Render omdat mijn portfolio daar ook al op staat, wat het beheer eenvoudiger maakt.
+
+Het deployen ging niet in één keer goed. Mijn project stond in een diper mapniveau (/PokemonTCG/PokemonTCG), waardoor Render deze structuur niet goed herkende. Uiteindelijk heb ik dit opgelost door:
+
+* De mapnaam te wijzigen van PokémonTCG naar PokemonTCG
+* De package-lock.json te verplaatsen naar de juiste map
+* Over te stappen van adapter-auto naar adapter-node, omdat Render een specifieke adapter nodig had
+
+Na meerdere foutmeldingen en wat troubleshooting is het uiteindelijk gelukt om de server live te krijgen.
+
+### Uitlegpagina en interface-verbeteringen
+
+Op dezelfde dag heb ik een uitlegpagina toegevoegd die tussen de bestaande pagina’s staat. Deze pagina verduidelijkt voor wie de browser bedoeld is en waarom je deze zou gebruiken. Omdat het een statische pagina is, was het niet nodig om een +page.server.js toe te voegen. Ik heb een eenvoudige knop toegevoegd om door te gaan naar de volgende pagina.
+
+Tot slot heb ik op vrijdag een informatie-icoontje (i) toegevoegd. Dit icoon opent een dropdown met uitleg over verschillende Pokémontermen. Ik heb dit geplaatst tussen de statische tekst en de binder met filters en statistieken, zodat de gebruiker snel extra informatie kan vinden wanneer dat nodig is.
 
 ---
