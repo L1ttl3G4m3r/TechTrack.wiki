@@ -236,10 +236,14 @@ Tot slot heb ik op vrijdag een informatie-icoontje (i) toegevoegd. Dit icoon ope
 
 **Doel:** Finish 'n touches
 
-### Maandag
+### Code standaarden & wiki bijwerken
 
 Op maandag heb ik wat inschattingen gedaan over de overige user test en ben ik erachter gekomen dat om de laatste interacties toe te voegen dat het best lastig kan worden en hier heb ik niet meer de tijd voor om dit nog toe te voegen. Daarnaast zal het dan ook teveel API calls kosten waardoor ik niet alles meer even goed kan testen en accuraat kan ophalen.
 
 Ik heb er daarom voor gekozen om verder te gaan aan het fine tunen van mijn code en deze in de komende 2 dagen semantischer te maken waardoor de code makkelijker overdraagbaar wordt. Ik lijkt mij belangrijker dan extra functies toevoegen die heel lang gaan duren.
+
+Nadat ik mijn code semantisch heb geschreven ben ik daarna verder gegaan met mijn code standaarden optimaliseren. Zo heb ik een aantal onderwerpen toegevoegd en een aantal gewijzigd zodat dit volledig bij mijn code past.
+
+Als laatste heb ik nog mijn wiki aangepast en heb ik alle bronnen benoemd in hulpmiddelen zodat het voor iedereen duidelijk is waar ik mijn bronnen vandaan heb.
 
 ---
