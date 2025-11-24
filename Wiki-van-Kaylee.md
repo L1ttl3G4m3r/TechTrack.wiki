@@ -231,3 +231,15 @@ Op dezelfde dag heb ik een uitlegpagina toegevoegd die tussen de bestaande pagin
 Tot slot heb ik op vrijdag een informatie-icoontje (i) toegevoegd. Dit icoon opent een dropdown met uitleg over verschillende Pokémontermen. Ik heb dit geplaatst tussen de statische tekst en de binder met filters en statistieken, zodat de gebruiker snel extra informatie kan vinden wanneer dat nodig is.
 
 ---
+
+## Week 6
+
+**Doel:** Finish 'n touches
+
+### Maandag
+
+Op maandag heb ik wat inschattingen gedaan over de overige user test en ben ik erachter gekomen dat om de laatste interacties toe te voegen dat het best lastig kan worden en hier heb ik niet meer de tijd voor om dit nog toe te voegen. Daarnaast zal het dan ook teveel API calls kosten waardoor ik niet alles meer even goed kan testen en accuraat kan ophalen.
+
+Ik heb er daarom voor gekozen om verder te gaan aan het fine tunen van mijn code en deze in de komende 2 dagen semantischer te maken waardoor de code makkelijker overdraagbaar wordt. Ik lijkt mij belangrijker dan extra functies toevoegen die heel lang gaan duren.
+
+---
