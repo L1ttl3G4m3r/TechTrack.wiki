@@ -4,6 +4,7 @@
 3. [List of Requirements](#list-of-requirements)
 4. [Overzicht schema API's](#overzicht-schema-api's)
 5. [Verdieping Doelgroep](#verdieping-doelgroep)
+6. [Hulpmiddelen](#hulpmiddelen)
 
 ## Documentatie
 
@@ -94,5 +95,18 @@ Daarnaast wil ik met het project laten zien dat data op een speelse, interactiev
 - Deviaties: speciale promo's, alternatieve covers, internationale varianten.
 - Uitbraken in populariteit (bijv. door media)
 - Risico's: overdrukking, herdrukking, veranderende game-meta of populariteit, opkomst van digitale kaarten.
+
+<p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
+
+## Hulpmiddelen
+
+De volgende sites heb ik gebruikt om mij te helpen met de juiste informatie verschaffen om mijn code zo te kunnen schrijven:
+
+- [Pokémon Price Tracker API Documentatie](https://www.pokemonpricetracker.com)
+- [D3 Documentatie](https://d3js.org/getting-started)
+- [SvelteKit Documentatie](https://svelte.dev/docs/kit/introduction)
+- [Project online zetten via Render](https://svelte.dev/docs/kit/building-your-app)
+- [Geschiedenis kaarten ophalen](https://chatgpt.com/c/69147694-a898-8328-8310-74f6cc960042)
+- [Dominante kleur pakken van de kaart](https://chatgpt.com/c/691c86cd-da30-8332-9ab1-c052276b65fa)
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
