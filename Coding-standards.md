@@ -6,150 +6,202 @@ Dit document beschrijft de coding standards en keuzes die ik hanteer tijdens het
 
 ## 1. Algemene Structuur
 
-- **Project structuur**:
+- **Map structuur**:
 
-- Elke pagina heeft **eigen +page.server.js** voor server-side data fetching.
-- Componenten zoals `Card.svelte` en `PriceMarket.svelte` zijn **herbruikbaar** en worden vanuit `+page.svelte` aangeroepen.
+```bash
+PokemonTCG/
+└─ src/
+   ├─ components/      # Alle Svelte-componenten
+   │  └─ BinderOverlay.svelte
+   ├─ routing/         # +page.svelte, +page.server.js
+   └─ lib/             # Utilities, helpers
+```
 
-**Voorbeeld component aanroepen in +page.svelte:**
+**Bestandsnamen**
+
+- Componenten: PascalCase (BinderOverlay.svelte)
+- Routing: +page.svelte, +page.server.js
+- Grote JS-bestanden: camelCase (dataFetch.js, dataClean.js)
+- CSS: global.css
+- Afbeeldingen: kleine letters (pokeball.png)
+
+**Code formatting**
+
+- Indentatie: 2 spaties
+- Line endings: CRLF
+- COmmentaarstijl: inline (//) en blok (/* */) waar nodig
+
+---
+
+## 2. HTML / Svelte templates
+
+**Naming conventies**
+
+- Classes en id's: kebab-case, bij complexe structuren kebab__case
+- Voorbeeld
+
+```html
+<div class="binder-overlay"></div>
+<div class="card__highlighted"></div>
+```
+
+**Attributen**
+
+- Quotes: enkel '
+- Alt-teksten bij waar nodig
+- Gebruik semantische tags waar relevant: <header>, <footer>, <main>, <atricle>
+
+**Structuurvoorbeeld Svelte**
+
 ```svelte
-<script>
-import Card from "$lib/components/Card.svelte";
-export let data;
-let topCards = data.topCards ?? [];
-</script>
-
-{#each topCards as card}
-<Card {card} />
-{/each}
+<header class="main-header">
+  <h1>Pokémon TCG Binder</h1>
+</header>
+<main>
+  <BinderOverlay />
+</main>
 ```
 
 ---
 
-## 2. Data Handling & API
+## 3. CSS
 
-- Data wordt altijd **opgevraagd in +page.server.js.**
-- Voor elke pagina wordt een **eigen server file** gebruikt om te voorkomen dat data elkaar overschrijft.
-- De URL voor de API wordt **exact zo gebruikt als werkt:**
-```javascript
-const res = await fetch(
-  `https://www.pokemonpricetracker.com/api/v2/cards?sortBy=price&sortOrder=desc&limit=9`,
-  { headers: { Authorization: `Bearer ${SECRET_API_KEY}` } }
-);
-```
-- Fallbacks:
-```javascript
-const topCards = (json.data || []).map((c) => ({
-  id: c.id || c.tcgPlayerId,
-  name: c.name,
-  image: c.imageUrl,
-  setName: c.setName,
-  rarity: c.rarity || 'Onbekend',
-  price: Number(c.prices?.market ?? 0)
-}));
-```
+**Naming conventies**
 
----
+- Zelfde als HTML/Svelte: kebab-case en kebab__case
+- Voorbeeld:
 
-## 3. Componenten
-
-- Card.svelte: toont afbeelding, naam, set en prijs van een kaart.
-```svelte
-<script>
-  export let card;
-</script>
-
-<div class="card">
-  <img src={card.image} alt={card.name} />
-  <h3>{card.name}</h3>
-  <p>{card.setName} | {card.rarity}</p>
-  <p>€{card.price}</p>
-</div>
-```
-- Overlay component (chart) kan **geopend en gesloten worden, staat niet altijd in beeld.
-```svelte
-<button on:click={() => showOverlay = true}>Open Chart</button>
-{#if showOverlay}
-  <div class="overlay">
-    <button on:click={() => showOverlay = false}>Sluit</button>
-    <svg bind:this={svgContainer}></svg>
-  </div>
-{/if}
-```
-
----
-
-## 4. CSS & Styling
-
-- Alle globale stijlen in **global.css**, component-specifieke stijlen inline in .svelte bestanden.
-- Layout:
 ```css
-.binder-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-  margin-top: 2rem;
+.card__highlighted {
+  color: red;
+}
+```
+
+**Units**
+
+- Globaal: rem en %
+- Componenten: px alleen als scaling niet belangrijk is
+
+**Quotes**
+
+- Enkel '
+
+**Properties**
+
+- Properties gegroepeerd met header comments
+
+```css
+/* ------------------------- */
+/* Reset & body styling */
+/* ------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+  color: var(--text-color);
 }
 ```
 
 ---
 
-## 5. Sorteeropties & Interacties
+## 4. JavaScript
 
-- Sorteeropties: prijs, naam, zeldzaamheid
+**Naming conventies**
+
+- Variabelen: camelCase
+- Functies: benaamde functies
+
+**Functies**
+
+- Gebruik van async functies
+- Geen arrow functies
+- Voorbeeld:
+
+```javascript
+async function fetchData(url) {
+  const response = await fetch(url);
+  return response.json();
+}
+```
+
+**Exports**
+
+- Standaard exports voor modules
+
+```javascript
+export default fetchData;
+```
+
+**Linters**
+
+- ESlint en Prettier zijn aanwezig
+- Automatische formatting en linting voor consistente stijl
+
+---
+
+## 5. Svelte / SvelteKit
+
+**Components**
+
+- PascalCase voor componentnamen
+- Props: camelCase
+
+**Lifecycle hooks**
+
+- Gebruik waar nodig:
+
 ```svelte
-<select bind:value={sortOption} on:change={() => sortCards(sortOption)}>
-  <option value="price">Prijs: Hoog → Laag</option>
-  <option value="rarity">Zeldzaamheid</option>
-  <option value="name">Naam: A → Z</option>
-</select>
+<script>
+  import { onMount, onDestroy } from 'svelte';
+
+  onMount(() => {
+    console.log('Component mounted');
+  });
+
+  onDestroy(() => {
+    console.log('Component destroyed');
+  });
+</script>
 ```
-- Sorteerfunctie:
+
+**Event naming**
+
+- Gebruik camelCase
+
+---
+
+## 6. D3
+
+**Selections
+
+- Korte en duidelijke namen
+
 ```javascript
-function sortCards(option) {
-  if (option === "price") {
-    displayedCards = [...topCards].sort((a,b) => b.price - a.price);
-  } else if (option === "rarity") {
-    const order = ["Common","Uncommon","Rare","Rare Holo","Ultra Rare","Secret Rare"];
-    displayedCards = [...topCards].sort((a,b) => {
-      const aIndex = order.indexOf(a.rarity) ?? 99;
-      const bIndex = order.indexOf(b.rarity) ?? 99;
-      return aIndex - bIndex;
-    });
-  } else if (option === "name") {
-    displayedCards = [...topCards].sort((a,b) => a.name.localeCompare(b.name));
-  }
-}
+const svg = d3.select('svg');
+const c = svg.selectAll('circle');
 ```
 
----
+**Transitions**
 
-## 6. Svelte Specifieke Keuze
-
-- **Geen uitgebreide $: reactive statements** overal; enkel waar nodig voor updates.
-- Data vanuit server wordt **via export let data** in de pagina gebruikt.
-- Event-driven updates waar nodig.
+- Niet gebruikt
 
 ---
 
-## 7. Best Practices
+## 7. Vite / Build
 
-- **Environment variables** gebruiken voor API keys.
-- **Caching:** data wordt 1 uur gecachet op server-side.
-- **Error handling:** console.error en fallback naar lege array of default waarde.
-```javascript
-try {
-  const res = await fetch(url, { headers });
-  if (!res.ok) throw new Error(`API returned ${res.status}`);
-} catch(err) {
-  console.error("Fout bij ophalen top kaarten:", err);
-  return [];
-}
+**Data hosting**
+
+- Gebruik Render om data online te publiceren
+
+**Development en Build
+
+```bash
+npm run dev     # start dev server
+npm run build   # build project
 ```
 
----
+**Vite configuratie**
 
-## 8. Toekomstige uitbreiden
-
-- D3 chart overlays uitbreiden met dynamische visualisaties.
-- Extra filters of zoekopties later toevoegen.
+- Cofigureer alles via vite.config.js indien nodig
+- Gebruik npm scripts voor consistente commands
