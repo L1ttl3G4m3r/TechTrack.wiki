@@ -281,4 +281,11 @@ Dan een ander irritatie punt was dat alles onder elkaar stond op een vrij onlogi
 
 Om een beetje een wouw effect te geven heb ik aan het begin van de website een cursor animatie gemaakt dat er een highlight over de cursor heen zit. Dit is simpel om de website te vermooien, maar heeft verder geen andere toegevoegde waarde.
 
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/main/ReadMeImages/herkansing1.png" height="200">
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/main/ReadMeImages/herkansing2.png" height="200">
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/main/ReadMeImages/herkansing3.png" height="200">
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/main/ReadMeImages/herkansing4.png" height="200">
+<img src="https://github.com/L1ttl3G4m3r/TechTrack/blob/main/ReadMeImages/herkansing5.png" height="200">
+
+
 ---
