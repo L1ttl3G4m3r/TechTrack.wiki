@@ -230,3 +230,55 @@ Nadat ik mijn code semantisch heb geschreven ben ik daarna verder gegaan met mij
 Als laatste heb ik nog mijn wiki aangepast en heb ik alle bronnen benoemd in hulpmiddelen zodat het voor iedereen duidelijk is waar ik mijn bronnen vandaan heb.
 
 ---
+
+## Herkansing
+
+**Doel:** Visualisatie verbeteren.
+
+Na het hebben van het eindgesprek met Danny werd al snel duidelijk dat deze opdracht een goeie uitstraling miste. Zo ben ik daarmee ook aan de slag gegaan om ook dit project met trots op mijn portfolio te kunnen zetten.
+
+Ik heb daarom ook voor mijzelf een takenlijst opgezet met alle benodigde veranderingen aan dit project:
+
+- Achtergrond aanpassen en visueel sterker te maken.
+- Buttons aanpassen en een andere kleur geven.
+- D3 visualisatie aanpassen door missende onderdelen toe te voegen en te wijzigen.
+- Cards beter visualiseren d.m.v. font size en kleur.
+- Hoofdscherm anders opstellen zodat er niet overbodig veel naar beneden gescrolled hoeft te worden.
+- Eventuele animaties als er tijd is.
+
+
+**Achtergrond**
+
+Als gauw kwam ik erachter dat de achtergrond veel te sterk was en heel speels eruit ziet. Ik wil eigenlijk een serieuzer beeld gaan creeëren door niet met rood aan de slag te gaan, maar met donkerblauw. Specifiek deze kleur aangezien deze ook wordt gebruikt in de documentatie van de Pokémon Price Tracker en dit mij daarom ook aansprak.
+
+Daarnaast heb ik afscheid genomen van overgebruikte extra achtergronden voor componenten. De gele border was daarbij ook teveel van het goeie en heb ik hierbij weggehaald.
+
+
+**Buttons**
+
+Als volgende ben ik aan de slag gegaan met het veranderen van de buttons. Deze hadden ook de gele kleur op de hover state en dit past natuurlijk niet meer bij de huidige veranderingen van de achtergrond etc.
+
+Deze buttons heb ik daarnaast ook wat ronder gemaakt en heb ik de over state in lichtblauw gemaakt zodat dit niet zou overlappen met het donkerblauw, maar dat er wel visueel duidelijk is dat je erop kan klikken.
+
+**D3**
+
+Na het gesprek van vrijdag was een van de feedback punten om labels toe te voegen aan de x en y as om zo aan te geven over welke waarde het daadwerkelijk gaat. Dit heb ik dan ook toegevoegd.
+
+Ook was het volgende aandachtspunt om de range van de waarde aan te passen op de content die er is. Voorheen begon ik namelijk op 0, maar om beter in te kunnen zoomen op de verschillen in prijzen heb ik het zo aangepast dat het begint bij de eerste genomen waarde en eindigd bij het einde van de laatste waarde.
+
+
+**Cards**
+
+Een van de onderdelen die ik zelf heel irritant vond was de fonts en informatie die gedeeld werd onder elke kaart in de binder. Dit heb ik daarom ook aangepast dat de naam iets groter is dan de rest en een andere kleur heeft. Ook heb ik de andere informatie beter geschaald waardoor de informatie wat makkelijker te lezen is.
+
+
+**Binder Hoofdscherm**
+
+Dan een ander irritatie punt was dat alles onder elkaar stond op een vrij onlogische wijze. Zo heb ik als wijziging aangepast dat je alle knoppen op een rij hebt en daarnaast een tooltip hebt voor extra informatie i.p.v. een drop down menu wat alles naar beneden verschoof.
+
+
+**Animaties**
+
+Om een beetje een wouw effect te geven heb ik aan het begin van de website een cursor animatie gemaakt dat er een highlight over de cursor heen zit. Dit is simpel om de website te vermooien, maar heeft verder geen andere toegevoegde waarde.
+
+---
